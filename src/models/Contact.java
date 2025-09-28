@@ -11,10 +11,10 @@ package models;
 public class Contact {
 
     private String name;
-    private int phoneNumber;
+    private String phoneNumber;
     private String email;
 
-    public Contact(String name, int phoneNumber, String email) {
+    public Contact(String name, String phoneNumber, String email) {
         this.name = name;
         this.phoneNumber = phoneNumber;
         this.email = email;
@@ -31,11 +31,11 @@ public class Contact {
         this.name = name;
     }
 
-    public int getPhoneNumber() {
+    public String getPhoneNumber() {
         return phoneNumber;
     }
 
-    public void setPhoneNumber(int phoneNumber) {
+    public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
     }
 

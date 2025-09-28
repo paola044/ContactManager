@@ -4,6 +4,10 @@
  */
 package views;
 
+import java.util.ArrayList;
+import javax.swing.table.DefaultTableModel;
+import models.Contact;
+
 /**
  *
  * @author Paola
@@ -15,6 +19,13 @@ public class CenterPanel extends javax.swing.JPanel {
      */
     public CenterPanel() {
         initComponents();
+    }
+    
+    public void updateTable(ArrayList<Contact> contacts){
+        DefaultTableModel model = (DefaultTableModel) tableContacts.getModel();
+        for (Contact c : contacts){
+            model.addRow(new Object[]{c.getName(), c.getPhoneNumber(), c.getEmail()});
+        }
     }
 
     /**
@@ -31,10 +42,7 @@ public class CenterPanel extends javax.swing.JPanel {
 
         tableContacts.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null},
-                {null, null, null},
-                {null, null, null},
-                {null, null, null}
+
             },
             new String [] {
                 "Nombre", "Teléfono", "Correo"
@@ -63,7 +71,7 @@ public class CenterPanel extends javax.swing.JPanel {
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jScrollPane1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 300, Short.MAX_VALUE)
+            .addComponent(jScrollPane1, javax.swing.GroupLayout.DEFAULT_SIZE, 300, Short.MAX_VALUE)
         );
     }// </editor-fold>//GEN-END:initComponents
 

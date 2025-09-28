@@ -19,11 +19,11 @@ import models.Contact;
  *
  * @author Paola
  */
-public class ManagerContacts { //métodos para leer y guardar en el JSON
+public class ManagerContacts { 
 
     private static final Gson gson = new GsonBuilder().setPrettyPrinting().create();
 
-    public static void saveContactsToJson(ArrayList<Contact> contacts, String filePath) throws IOException { //capturar y manejar excepciones en el Control
+    public static void saveContactsToJson(ArrayList<Contact> contacts, String filePath) throws IOException { 
         try (FileWriter writer = new FileWriter(filePath)) {
             gson.toJson(contacts, writer);
         }

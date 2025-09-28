@@ -18,6 +18,7 @@ public class ContactDirectory {
     }
 
     public ContactDirectory() {
+        contacts = new ArrayList<Contact>();
     }
     
     public void addContact(Contact contact){

@@ -24,6 +24,24 @@ public class FirstPanel extends javax.swing.JPanel {
         btnAddContact.setActionCommand("ADD_CONTACT");
         btnAddContact.addActionListener(this.listener);
     }
+    
+    public String getNameInput(){
+        return txtName.getText();
+    }
+    
+    public String getPhoneNumberInput(){
+        return txtPhoneNumber.getText();
+    }
+    
+    public String getEmailInput(){
+        return txtEmail.getText();
+    }
+    
+    public void clearInputs() {
+        txtName.setText("");
+        txtPhoneNumber.setText("");
+        txtEmail.setText("");
+    }
 
     /**
      * This method is called from within the constructor to initialize the form.

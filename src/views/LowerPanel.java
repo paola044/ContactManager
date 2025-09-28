@@ -17,24 +17,14 @@ private ActionListener listener;
     public LowerPanel(ActionListener listener) {
         this.listener = listener;
         initComponents();
-        initActions();
-    }
-    
-    private void initActions(){
         addListenerBtnSaveJSON();
-        addListenerBtnLoadJSON();
     }
-    
+        
     private void addListenerBtnSaveJSON(){
         btnSaveJSON.setActionCommand("SAVE_JSON");
         btnSaveJSON.addActionListener(this.listener);
     }
     
-    private void addListenerBtnLoadJSON(){
-        btnLoadJSON.setActionCommand("LOAD_JSON");
-        btnLoadJSON.addActionListener(this.listener);
-    }
-
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -45,7 +35,6 @@ private ActionListener listener;
     private void initComponents() {
 
         btnSaveJSON = new javax.swing.JButton();
-        btnLoadJSON = new javax.swing.JButton();
 
         btnSaveJSON.setText("Guardar en JSON");
         btnSaveJSON.addActionListener(new java.awt.event.ActionListener() {
@@ -54,31 +43,20 @@ private ActionListener listener;
             }
         });
 
-        btnLoadJSON.setText("Cargar desde JSON");
-        btnLoadJSON.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                btnLoadJSONActionPerformed(evt);
-            }
-        });
-
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(100, 100, 100)
+                .addGap(230, 230, 230)
                 .addComponent(btnSaveJSON, javax.swing.GroupLayout.PREFERRED_SIZE, 140, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 128, Short.MAX_VALUE)
-                .addComponent(btnLoadJSON)
-                .addGap(100, 100, 100))
+                .addContainerGap(230, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(22, 22, 22)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnSaveJSON, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnLoadJSON, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addComponent(btnSaveJSON, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(23, Short.MAX_VALUE))
         );
     }// </editor-fold>//GEN-END:initComponents
@@ -87,13 +65,8 @@ private ActionListener listener;
         // TODO add your handling code here:
     }//GEN-LAST:event_btnSaveJSONActionPerformed
 
-    private void btnLoadJSONActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLoadJSONActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnLoadJSONActionPerformed
-
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton btnLoadJSON;
     private javax.swing.JButton btnSaveJSON;
     // End of variables declaration//GEN-END:variables
 }

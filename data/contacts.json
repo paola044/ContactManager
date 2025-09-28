@@ -1,1 +1,22 @@
-
+[
+  {
+    "name": "Luis",
+    "phoneNumber": "3012480108",
+    "email": "luis03@gmail.com"
+  },
+  {
+    "name": "Paola",
+    "phoneNumber": "3203349590",
+    "email": "paola04@gmail.com"
+  },
+  {
+    "name": "Inés",
+    "phoneNumber": "3112646187",
+    "email": "ines066@gmail.com"
+  },
+  {
+    "name": "Jhonnyd",
+    "phoneNumber": "3123456789",
+    "email": "jhonnyd07@gmail.com"
+  }
+]
